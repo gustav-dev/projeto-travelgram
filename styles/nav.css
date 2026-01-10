@@ -3,6 +3,7 @@ nav {
   justify-content: space-between;
   align-items: center;
   padding-block: 20px;
+  font: 16px/150% var(--font-family);
 }
 nav ul {
   list-style: none;
