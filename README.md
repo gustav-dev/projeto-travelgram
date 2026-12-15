@@ -1,6 +1,8 @@
 # Travelgram
 
-Perfil de viagens de Isabella Torres com uma galeria de 12 fotos. Estudo de interface em HTML e CSS.
+`HTML` `CSS` `Poppins`
+
+Perfil de viagens de Isabella Torres com uma galeria de 12 fotos.
 
 ## Decisões de interface
 
@@ -12,6 +14,14 @@ O cabeçalho reúne a biografia e os números da viagem. A galeria ocupa a área
 2. Abra [`index.html`](./index.html) no navegador.
 
 A página é estática e dispensa instalação de dependências. As fontes do Google Fonts precisam de conexão com a internet.
+
+### Pelo terminal
+
+Com Python 3 instalado, execute na pasta do projeto e abra [localhost:8000](http://localhost:8000). Para encerrar, pressione `Ctrl+C`.
+
+```sh
+python3 -m http.server 8000 --bind 127.0.0.1
+```
 
 ## Código
 
